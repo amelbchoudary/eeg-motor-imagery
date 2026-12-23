@@ -1,0 +1,16 @@
+# Exact versions, so results can be reproduced. Needs Python 3.12 or newer.
+
+# EEG
+moabb==1.7.2         # downloads the dataset and cuts it into labelled trials
+mne==1.13.2          # EEG signal processing and plots
+pyriemann==0.12      # covariance-based EEG classifiers, sklearn compatible
+
+# ML and general
+scikit-learn==1.10.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+
+# Notebook
+ipykernel==7.4.0     # lets Jupyter run code in this Python environment

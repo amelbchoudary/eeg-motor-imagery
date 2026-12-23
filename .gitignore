@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# EEG data: large and downloadable again through MOABB, so never committed
+mne_data/
+data/
+*.mat
+*.gdf
+*.edf
+*.fif
+
+# Secrets and machine-specific files
+.env
+.DS_Store
+.vscode/
+.idea/
